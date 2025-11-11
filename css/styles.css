@@ -1,0 +1,44 @@
+.cpt-relation {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+.cpt-relation h3 {
+  margin: 0 0 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meta-map-section {
+  margin-top: 10px;
+}
+
+.remove-relation {
+  color: #b32d2e;
+  text-decoration: none;
+}
+
+.remove-meta {
+  color: #a00;
+}
+
+
+#progress_indicator{
+  opacity: 0;
+  width: 0;
+  background-color: green;
+  height: 8px;
+  border-radius: 8px;
+}
+
+.p_wrap{
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 8px;
+}
