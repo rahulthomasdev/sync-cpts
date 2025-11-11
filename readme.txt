@@ -1,50 +1,71 @@
-Sync CPTs
-================
+=== Sync CPTs ===
+Contributors: rahulthomas  
+Tags: custom post types, cpt, sync, meta fields, api, rest api, multisite, content sync, data mapping  
+Requires at least: 6.0  
+Tested up to: 6.8  
+Stable tag: 1.0  
+License: GPLv2 or later  
+License URI: https://www.gnu.org/licenses/gpl-2.0.html  
 
-Description
------------
+Sync custom post types (CPTs) between multiple WordPress websites with meta field mapping and support for multiple post-type relationships.
 
-Sync custom post types between websites with meta field mapping -- supports multiple CPT relations.
+== Description ==
 
-Version
-----
+**Sync CPTs** is a powerful yet lightweight plugin that allows you to **synchronize custom post types between multiple WordPress sites**.  
 
-1.3
+Ideal for projects where you need to share, replicate, or manage content across different environments — such as staging-to-production sync, multisite setups, or cross-domain content mirroring.
 
-Author
------
+This plugin supports **meta field mapping**, allowing you to control exactly which data fields are synced and how they relate between post types on different sites.  
+You can also define **multiple CPT relations**, giving you full flexibility over how content types interact.
 
-Rahul Thomas
+== Features ==
 
-Author URI
----------
+* Sync custom post types between WordPress installations.  
+* Map meta fields between source and destination post types.  
+* Define multiple CPT relations — e.g., “Products” on Site A → “Catalog Items” on Site B.  
+* Supports syncing post data, and metadata.  
+* Works over the REST API for secure and efficient data transfer.  
+* Lightweight and developer-friendly — perfect for custom integrations.  
+* Compatible with WordPress 6.8+.
 
-License
--------
+== Use Cases ==
 
-GPL-2.0-or-later license.
+* Syncing product catalogs between sites.  
+* Centralized content management across multiple WordPress installs.  
+* Auto-publishing posts or events from one site to another.  
+* Cloning or mirroring CPT data during migrations or staging updates.
 
-Contributors
-------------
+== Installation ==
 
-Rahul Thomas
+1. Upload the plugin folder to the `/wp-content/plugins/` directory.  
+2. Activate the plugin through the **Plugins** menu in WordPress.  
+3. Navigate to the plugin’s settings page to configure your site connections and CPT mappings.  
+4. Select which CPTs and meta fields you want to sync.
 
-Tags
-----
+== Frequently Asked Questions ==
 
-custom post types, cpt, cpt relations, meta fields, sync cpt
+= Does this plugin require both sites to have the same post types? =  
+No. You can map a CPT from one site to a different CPT on another site using the field mapping interface.
 
-Requires at least
------------------
+= How does the plugin handle authentication? =  
+Sync CPTs uses the WordPress REST API and supports authentication through application passwords or custom tokens.
 
-WordPress 5.0
+= Can it sync taxonomy terms and featured images? =  
+Yes, taxonomy terms and media attachments can be synced along with the post data and meta fields.
 
-Tested up to
-------------
+= Does it work with multisite installations? =  
+Yes, it’s fully compatible with WordPress Multisite and standalone installs.
 
-WordPress 5.8.2
+== Future Roadmap ==
 
-Stable tag
-------------
+* **Bidirectional sync** — update data in both directions between connected sites.  
+* **Selective sync filters** — include/exclude posts by taxonomy or meta conditions.  
+* **Scheduled syncs** — automate synchronization at defined intervals.  
+* **Sync logs and reporting** — track changes, conflicts, and sync history.  
+* **Integration with popular plugins** like ACF, WooCommerce, and Pods.
 
-2.3
+== Changelog ==
+
+= 1.0 =  
+* Initial release.  
+* Added core functionality for syncing CPTs and meta fields bet*
